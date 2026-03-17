@@ -1,0 +1,10 @@
+#Secrets
+.env
+
+# ChromaDB artifacts
+*.bin
+*.sqlite3
+.env
+*.bin
+*.sqlite3
+*chromadb/
